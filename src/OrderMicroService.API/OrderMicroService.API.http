@@ -1,0 +1,6 @@
+@OrderMicroService.API_HostAddress = http://localhost:5211
+
+GET {{OrderMicroService.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
